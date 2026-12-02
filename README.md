@@ -60,23 +60,23 @@
 
 💾 **Languages:**
 ```text
-Python          374h 24m         ████████░░░░░░░░░░░░  38.87%
-Other           206h 20m         ████░░░░░░░░░░░░░░░░  21.42%
-TypeScript      195h 16m         ████░░░░░░░░░░░░░░░░  20.27%
-Markdown        118h 56m         ██░░░░░░░░░░░░░░░░░░  12.35%
-Text            62h 16m          █░░░░░░░░░░░░░░░░░░░   6.47%
+Python          379h 16m         ████████░░░░░░░░░░░░  39.07%
+Other           208h 8m          ████░░░░░░░░░░░░░░░░  21.44%
+TypeScript      196h 17m         ████░░░░░░░░░░░░░░░░  20.22%
+Markdown        121h 13m         ██░░░░░░░░░░░░░░░░░░  12.49%
+Text            62h 50m          █░░░░░░░░░░░░░░░░░░░   6.47%
 ```
 
 💼 **Projects:**
 ```text
-Optivators      407 hrs 34 mins  ████████████░░░░░░░░  60.21%
-Niora-Fashion   52 hrs 24 mins   ██░░░░░░░░░░░░░░░░░░   7.74%
-rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   7.19%
-Agent-Venom     17 hrs 3 mins    █░░░░░░░░░░░░░░░░░░░   2.52%
-geonavi1        16 hrs 19 mins   ░░░░░░░░░░░░░░░░░░░░   2.41%
+Optivators      413 hrs 41 mins  ████████████░░░░░░░░  60.45%
+Niora-Fashion   52 hrs 24 mins   ██░░░░░░░░░░░░░░░░░░   7.66%
+rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   7.11%
+Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.49%
+geonavi1        16 hrs 21 mins   ░░░░░░░░░░░░░░░░░░░░   2.39%
 ```
 
-**Total:** 963h 9m 15s
+**Total:** 970h 47m 51s
 <!-- HACKATIME:END -->
 
 </div>
