@@ -69,7 +69,7 @@ Text            62h 50m          █░░░░░░░░░░░░░░�
 
 💼 **Projects:**
 ```text
-Optivators      413 hrs 41 mins  ████████████░░░░░░░░  60.45%
+Optivators      413 hrs 41 mins  ████████████░░░░░░░░  60.46%
 Niora-Fashion   52 hrs 24 mins   ██░░░░░░░░░░░░░░░░░░   7.66%
 rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   7.11%
 Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.49%
