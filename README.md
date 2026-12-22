@@ -60,23 +60,23 @@
 
 💾 **Languages:**
 ```text
-Python          392h 24m         ███████░░░░░░░░░░░░░  37.35%
-Other           258h 54m         █████░░░░░░░░░░░░░░░  24.65%
-TypeScript      203h 50m         ████░░░░░░░░░░░░░░░░  19.40%
-Markdown        138h 46m         ███░░░░░░░░░░░░░░░░░  13.21%
-Text            67h 5m           █░░░░░░░░░░░░░░░░░░░   6.39%
+Python          392h 36m         ███████░░░░░░░░░░░░░  37.30%
+Other           260h 19m         █████░░░░░░░░░░░░░░░  24.73%
+TypeScript      204h 16m         ████░░░░░░░░░░░░░░░░  19.41%
+Markdown        138h 46m         ███░░░░░░░░░░░░░░░░░  13.19%
+Text            67h 16m          █░░░░░░░░░░░░░░░░░░░   6.39%
 ```
 
 💼 **Projects:**
 ```text
-Optivators      472 hrs 5 mins   █████████████░░░░░░░  65.37%
-rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.73%
+Optivators      474 hrs 5 mins   █████████████░░░░░░░  65.47%
+rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.72%
 Niora-Fashion   17 hrs 43 mins   ░░░░░░░░░░░░░░░░░░░░   2.45%
 Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.36%
-Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.19%
+Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.18%
 ```
 
-**Total:** 1050h 31m 51s
+**Total:** 1052h 31m 28s
 <!-- HACKATIME:END -->
 
 </div>
