@@ -69,11 +69,11 @@ Text            67h 16m          █░░░░░░░░░░░░░░�
 
 💼 **Projects:**
 ```text
-Optivators      474 hrs 5 mins   █████████████░░░░░░░  65.47%
-rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.72%
-Niora-Fashion   17 hrs 43 mins   ░░░░░░░░░░░░░░░░░░░░   2.45%
-Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.36%
-Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.18%
+Optivators      474 hrs 5 mins   █████████████░░░░░░░  65.75%
+rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.75%
+Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.37%
+Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.19%
+Niora-Fashion   14 hrs 38 mins   ░░░░░░░░░░░░░░░░░░░░   2.03%
 ```
 
 **Total:** 1052h 31m 28s
