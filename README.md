@@ -69,11 +69,11 @@ Text            67h 16m          █░░░░░░░░░░░░░░�
 
 💼 **Projects:**
 ```text
-Optivators      474 hrs 5 mins   █████████████░░░░░░░  66.24%
-rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.80%
-Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.38%
-Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.21%
-AnnudhaTheMagicGirl 14 hrs 7 mins    ░░░░░░░░░░░░░░░░░░░░   1.97%
+Optivators      474 hrs 5 mins   █████████████░░░░░░░  66.58%
+rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.83%
+Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.40%
+Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.22%
+AnnudhaTheMagicGirl 14 hrs 7 mins    ░░░░░░░░░░░░░░░░░░░░   1.98%
 ```
 
 **Total:** 1052h 31m 28s
