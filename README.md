@@ -69,7 +69,7 @@ Text            68h 4m           █░░░░░░░░░░░░░░�
 
 💼 **Projects:**
 ```text
-Optivators      476 hrs 58 mins  █████████████░░░░░░░  66.39%
+Optivators      476 hrs 58 mins  █████████████░░░░░░░  66.40%
 rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.77%
 Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.37%
 Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.20%
