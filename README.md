@@ -60,23 +60,23 @@
 
 💾 **Languages:**
 ```text
-Python          393h 56m         ███████░░░░░░░░░░░░░  37.19%
-Other           263h 50m         █████░░░░░░░░░░░░░░░  24.91%
-TypeScript      204h 40m         ████░░░░░░░░░░░░░░░░  19.32%
-Markdown        140h 48m         ███░░░░░░░░░░░░░░░░░  13.29%
-Text            68h 4m           █░░░░░░░░░░░░░░░░░░░   6.43%
+Python          395h 47m         ███████░░░░░░░░░░░░░  37.15%
+Other           237h 16m         ████░░░░░░░░░░░░░░░░  22.27%
+TSX             162h 49m         ███░░░░░░░░░░░░░░░░░  15.29%
+Markdown        141h 27m         ███░░░░░░░░░░░░░░░░░  13.28%
+TypeScript      81h 43m          ██░░░░░░░░░░░░░░░░░░   7.67%
 ```
 
 💼 **Projects:**
 ```text
-Optivators      476 hrs 58 mins  █████████████░░░░░░░  66.40%
-rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.77%
-Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.37%
-Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.20%
-Golden-Star     14 hrs 17 mins   ░░░░░░░░░░░░░░░░░░░░   1.99%
+Optivators      481 hrs 59 mins  █████████████░░░░░░░  66.62%
+rfid-marathon   48 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░   6.72%
+Agent-Venom     17 hrs 3 mins    ░░░░░░░░░░░░░░░░░░░░   2.36%
+Youtube-downloader 15 hrs 46 mins   ░░░░░░░░░░░░░░░░░░░░   2.18%
+Golden-Star     14 hrs 17 mins   ░░░░░░░░░░░░░░░░░░░░   1.98%
 ```
 
-**Total:** 1059h 15m 1s
+**Total:** 1065h 14m 45s
 <!-- HACKATIME:END -->
 
 </div>
